@@ -13,8 +13,7 @@
  * @link      https://github.com/oidc-wp
  *
  * @wordpress-plugin
- * Plugin Name:       OpenID Connect Generic
- * Plugin URI:        https://oidc-wp.github.io/
+ * Plugin Name:       OpenID Connect Generic (FX)
  * Description:       Connect to an OpenID Connect identity provider using Authorization Code Flow.
  * Version:           3.13.0
  * Requires at least: 6.7
@@ -25,7 +24,7 @@
  * Domain Path:       /languages
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
- * GitHub Plugin URI: https://github.com/oidc-wp/openid-connect-generic
+ * Update URI:        https://github.com/FranzXKohl/openid-connect-generic
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -868,4 +867,4 @@ register_activation_hook( __FILE__, array( 'OpenID_Connect_Generic', 'activation
 register_deactivation_hook( __FILE__, array( 'OpenID_Connect_Generic', 'deactivation' ) );
 
 // Provide publicly accessible plugin helper functions.
-require_once 'includes/functions.php';
+require_once __DIR__ . '/includes/functions.php';
